@@ -1,0 +1,21 @@
+================================================================================
+INDIVIDUAL ARTICLE SENTIMENT ANALYSIS REPORT
+================================================================================
+Total Articles Collected: 236
+Articles Selected for Analysis: 1
+Selection Mode: Specific Selection
+================================================================================
+
+ARTICLE #1 (Original #2)
+Sentiment: Neutral
+Original Text:
+Is southern Yemen’s next phase being decided on the ground? - Al Jazeera <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOcnhPZmgyVkJfeWxkUUdsNXpkZ2UyRFN6alFqWkhHNGJpeXpseVV2b29ZN1JyZ3RvdXEtam1yaXdLNm5Yc3FULUctaXNJY0F5Ujk0R1Vpa0ZVT2QtRloyM1BPc0VpNVFUM3hQMmltZDNhM1lfOEVxUjJXLTNRRjZJMFZmS2JDcms2elZ2dVNzNndURWpVaXFBYWNKRjFXTjNvVXJqetIBqgFBVV95cUxQS0FIN3JOajF6eHo3X2NrTlh4bGI0SnBrUFdrYWVJTVhRQnlEVDZjbldlX3R0Y1U4cGNCckFDUFBidVhJY2VqSFVTYTN2bm13MF8zMXhYV0k5andFYXVwbWFvMUFtUVlzRGV0X0FrRkVyeUQwQlB2Y1BqRzJsZDNvWUhWN0drQXdXRnRGZE5GVGppMzljODhaUk9peXQtQXhMem9JbElDeG1DUQ?oc=5" target="_blank">Is southern Yemen’s next phase being decided on the ground?</a>&nbsp;&nbsp;<font color="#6f6f6f">Al Jazeera</font>
+--------------------------------------------------------------------------------
+
+================================================================================
+SUMMARY
+================================================================================
+Total Articles Analyzed: 1
+Positive: 0
+Negative: 0
+Neutral: 1
